@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SASS SAFAR</title>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>SASS SAFAR</h1>
+
+    <div class="stats">
+        <p id="totalVerse">Total Collecté : 0 F / 1 125 000 F</p>
+    </div>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="globalBar">0%</div>
+    </div>
+
+    <div class="form">
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Nom utilisateur"
+        >
+
+        <button id="addUser">
+            Ajouter Utilisateur
+        </button>
+
+    </div>
+
+    <div class="users" id="usersContainer">
+
+    </div>
+
+</div>
+
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <span class="close" id="closeModal">
+            &times;
+        </span>
+
+        <h2>Détails utilisateur</h2>
+
+        <p id="mNom"></p>
+
+        <p id="mVerse"></p>
+
+        <p id="mReste"></p>
+
+        <p id="mPercent"></p>
+
+        <button
+            class="action-btn add-btn"
+            id="addVersement"
+        >
+            Ajouter un versement
+        </button>
+
+        <button
+            class="action-btn delete-btn"
+            id="deleteUser"
+        >
+            Supprimer l'utilisateur
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js">
+
+
+
+</script>
+
+</body>
+</html>
