@@ -1,10 +1,15 @@
 const OBJECTIF_GLOBAL = 1125000;
 const OBJECTIF_USER = 25000;
 
-let utilisateurs =
-JSON.parse(
-localStorage.getItem("sassSafarUsers")
-) || [];
+let utilisateurs = []
+try{
+    utilisateurs = JSON.parse(
+        localStorage.getItem("sassSafarUsers")
+    ) || [];
+}
+catch{
+    utilisateurs = [];
+}
 
 let utilisateurActif = null;
 
